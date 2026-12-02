@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 317,
-    "timeDay": 430,
-    "timeWeek": 254,
-    "timeMonth": 326,
+    "timeDay": 216,
+    "timeWeek": 270,
+    "timeMonth": 324,
     "timeYear": 317,
     "dailyMinutesDown": {
       "2026-03-20": 18,
@@ -36,8 +36,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 284,
-    "timeDay": 376,
-    "timeWeek": 227,
+    "timeDay": 246,
+    "timeWeek": 251,
     "timeMonth": 286,
     "timeYear": 284,
     "dailyMinutesDown": {
@@ -57,14 +57,14 @@
     "slug": "corp-portal",
     "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "98.98%",
-    "uptimeWeek": "99.85%",
-    "uptimeMonth": "99.97%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 292,
-    "timeDay": 196,
-    "timeWeek": 199,
-    "timeMonth": 265,
+    "timeDay": 147,
+    "timeWeek": 217,
+    "timeMonth": 267,
     "timeYear": 292,
     "dailyMinutesDown": {
       "2026-02-05": 24,
@@ -73,8 +73,7 @@
       "2026-06-03": 19,
       "2026-06-02": 4,
       "2026-06-27": 26,
-      "2026-06-28": 55,
-      "2026-12-01": 15
+      "2026-06-28": 55
     }
   },
   {
@@ -89,9 +88,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 283,
-    "timeDay": 371,
-    "timeWeek": 249,
-    "timeMonth": 287,
+    "timeDay": 246,
+    "timeWeek": 273,
+    "timeMonth": 288,
     "timeYear": 283,
     "dailyMinutesDown": {
       "2026-06-03": 18,
