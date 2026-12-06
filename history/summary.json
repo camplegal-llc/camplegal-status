@@ -29,17 +29,17 @@
     "url": "https://client.camplegal.com/login",
     "icon": "https://icons.duckduckgo.com/ip3/client.camplegal.com.ico",
     "slug": "customer-portal",
-    "status": "down",
+    "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.45%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.96%",
-    "time": 282,
-    "timeDay": 133,
-    "timeWeek": 205,
-    "timeMonth": 258,
-    "timeYear": 282,
+    "time": 281,
+    "timeDay": 119,
+    "timeWeek": 192,
+    "timeMonth": 253,
+    "timeYear": 281,
     "dailyMinutesDown": {
       "2026-02-05": 24,
       "2026-03-20": 17,
@@ -48,7 +48,7 @@
       "2026-06-26": 18,
       "2026-06-27": 31,
       "2026-06-28": 59,
-      "2026-12-06": 0
+      "2026-12-06": 8
     }
   },
   {
